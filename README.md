@@ -1,5 +1,7 @@
+>**Archive Notice:** This is an older project kept public to document my programming progression over time.
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Wicin-134/W/refs/heads/main/w%20logo.png" width="400px" alt="W logo">
+  <img src="https://raw.githubusercontent.com/Wmakes/W/refs/heads/main/w%20logo.png" width="400px" alt="W logo">
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/created-2025-brightgreen?style=for-the-badge" alt="GitHub repo creation date">
@@ -30,7 +32,7 @@
 * **Clone the repository**:
 
   ```bash
-  git clone https://github.com/Wicin-134/W
+  git clone https://github.com/Wmakes/W
   cd W
   ```
 * **Run the interpreter** (current version: 0.9.1):
@@ -46,7 +48,7 @@
   * Download Python 3.10+ from [python.org](https://www.python.org/downloads/).
 * **Download W**:
 
-  * Clone or download from [GitHub](https://github.com/Wicin-134/W).
+  * Clone or download from [GitHub](https://github.com/Wmakes/W).
 * **Run**:
 
   ```bash
@@ -66,6 +68,3 @@
 ## License
 
 [GPL-3.0](LICENSE)
-
-
-
